@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" width="240" height="280">
+  <rect width="240" height="280" rx="24" fill="#f5f4ef"/>
+  <circle cx="120" cy="110" r="72" fill="#1f4a5c"/>
+  <circle cx="120" cy="92" r="30" fill="#d9a441"/>
+  <path d="M48 150 L92 90 L118 124 L140 100 L192 150 Z" fill="#f5f4ef"/>
+  <path d="M48 150 L92 90 L118 124 L140 100 L192 150 Z" fill="none" stroke="#1f4a5c" stroke-width="0"/>
+  <path d="M40 160 Q120 140 200 160" fill="none" stroke="#d9a441" stroke-width="3" stroke-linecap="round"/>
+  <text x="120" y="252" text-anchor="middle" font-family="Noto Serif KR, Batang, serif" font-size="22" font-weight="700" fill="#1f2a30">여행 플래너</text>
+</svg>

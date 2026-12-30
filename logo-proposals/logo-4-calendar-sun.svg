@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" width="240" height="280">
+  <rect width="240" height="280" rx="24" fill="#f5f4ef"/>
+  <circle cx="165" cy="60" r="26" fill="#d9a441"/>
+  <rect x="50" y="70" width="140" height="120" rx="18" fill="#ffffff" stroke="#1f4a5c" stroke-width="5"/>
+  <rect x="50" y="70" width="140" height="34" rx="18" fill="#1f4a5c"/>
+  <rect x="50" y="90" width="140" height="14" fill="#1f4a5c"/>
+  <line x1="82" y1="54" x2="82" y2="82" stroke="#1f4a5c" stroke-width="5" stroke-linecap="round"/>
+  <line x1="158" y1="54" x2="158" y2="82" stroke="#1f4a5c" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#1f4a5c">
+    <circle cx="82" cy="128" r="5"/>
+    <circle cx="120" cy="128" r="5"/>
+    <circle cx="158" cy="128" r="5"/>
+    <circle cx="82" cy="160" r="5"/>
+    <circle cx="120" cy="160" r="5"/>
+  </g>
+  <circle cx="158" cy="160" r="9" fill="#d9a441"/>
+  <text x="120" y="252" text-anchor="middle" font-family="Noto Serif KR, Batang, serif" font-size="22" font-weight="700" fill="#1f2a30">여행 플래너</text>
+</svg>
